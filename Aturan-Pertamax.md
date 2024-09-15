@@ -27,8 +27,8 @@
 > 11. Jika pertamax akan habis saat waktu update/ korepi sedang update, lebih baik di pause (tidak akan mendapat kompensasi)
 > 12. Tutorial/ Verif Hanya digunakan 1x saja, selanjutnya tinggal membuka korepi sampai PERTAMAX habis
 > 13. Jika ingin menggunakan config/ settingan cheat sebelumnya, silahkan pindahkan/ amankan file `config.json` kalian
-> 14. Ketika korepi ada update, hanya butuh file injector terbarunya/ tidak perlu mengulang tutorial - [Download File Terbaru](https://github.com/Cotton-Buds/calculator)
-> 15. Dan saat update injector, perlu verif ulang kuncinya `enc.json` - [Tutorial Verif Ulang `enc.json`](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+> 14. Ketika korepi ada update, hanya butuh file injector terbarunya dan perlu verif ulang kuncinya `enc.json` - [Tutorial Verif Ulang `enc.json` + Update](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+> 15. Jika ada error silahkan ke - [Mengatasi error yang sering terjadi](https://discord.com/channels/1251244897021722735/1282267184772681833/1282267184772681833)
 > 16. Ikuti tutorial dari awal sampai akhir, agar mudah di pahami
 ------------
 > [!WARNING]
