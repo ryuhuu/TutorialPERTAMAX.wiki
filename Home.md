@@ -4,7 +4,7 @@
 Dibuat oleh Ryuhuuu ~
 
 - # ❗ BACA ATURAN PERTAMAX SEBELUM MENGGUNAKANNYAAAAAAAA
- ## ⚠ Aturan PERTAMAX <<< Klik untuk melihat aturannya
+ ## [⚠ Aturan PERTAMAX](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Aturan-Pertamax) <<< Klik untuk melihat aturannya
 ---------- Tidak ada garansi jika salah menggunakannya ----------
 
 -----
