@@ -23,5 +23,5 @@ Dibuat oleh Ryuhuuu ~
 * ### [UNPAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Unpause)
 * ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
 * ### [Ganti Device/ Ganti HWID](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
-* ### Untuk Bot Website Baru bisa cek di - [Website Pertamax Baru](https://profile.korepi.com/)
+* ### Untuk Bot Website Baru bisa cek di - [Website Pertamax Baru](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Tutorial-Website-Baru)
 * ### Untuk Bot Website Lama langsung ke - [Website Pertamax Lama](https://agent.korepi.com/)
