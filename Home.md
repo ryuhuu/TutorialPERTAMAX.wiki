@@ -12,7 +12,7 @@ Dibuat oleh Ryuhuuu ~
 ### 🔑 Pilih Salah satu 
 ## Aktifkan PERTAMAX melalui Discord (Rekomendasi)
 ## Aktifkan PERTAMAX melalui Website Baru (Bagus untuk pemula/ tidak paham discord)
-## Aktifkan PERTAMAX melalui Website Lama (Opsional - )
+## Aktifkan PERTAMAX melalui Website Lama (Opsional ke 2)
 
 -----
 - # Tutorial PERTAMAX Lainnya
