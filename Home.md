@@ -11,7 +11,7 @@ Dibuat oleh Ryuhuuu ~
 - # 💖 Jika sudah silahkan aktifkan PERTAMAX, menggunakan panduan di bawah ini
 ### 🔑 Pilih Salah satu 
 ## [Aktifkan PERTAMAX melalui Discord (Rekomendasi)](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Aktifkan-PERTAMAX-menggunakan-Discord)
-## Aktifkan PERTAMAX melalui Website Baru (Bagus untuk pemula/ tidak paham discord)
+## [Aktifkan PERTAMAX melalui Website Baru (Bagus untuk pemula/ tidak paham discord)](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Aktifkan-PERTAMAX-menggunakan-Website-Baru)
 ## Aktifkan PERTAMAX melalui Website Lama (Opsional ke 2)
 
 -----
