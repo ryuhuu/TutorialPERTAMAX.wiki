@@ -11,7 +11,8 @@ Dibuat oleh Ryuhuuu ~
 - # 💖 Jika sudah silahkan aktifkan PERTAMAX, menggunakan panduan di bawah ini
 ### 🔑 Pilih Salah satu 
 ## Aktifkan PERTAMAX melalui Discord (Rekomendasi)
-## Aktifkan PERTAMAX melalui Website
+## Aktifkan PERTAMAX melalui Website Baru (Bagus untuk pemula/ tidak paham discord)
+## Aktifkan PERTAMAX melalui Website Lama (Opsional - )
 
 -----
 - # Tutorial PERTAMAX Lainnya
@@ -23,3 +24,4 @@ Dibuat oleh Ryuhuuu ~
 * ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
 * ### [Ganti Device/ Ganti HWID](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
 * ### Untuk Bot Website Baru bisa cek di - [Website Pertamax Baru](https://profile.korepi.com/)
+* ### Untuk Bot Website Lama langsung ke - [Website Pertamax Lama](https://agent.korepi.com/)
