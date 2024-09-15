@@ -41,5 +41,7 @@
 
 > [!TIP]
 > # Jika sudah habis/ tidak ada masa aktif pertamax sebelumnya Bisa ikuti tutorial salah satu di bawah ini 
-> ## - [Claim Kunci Pertamax Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord)
-> ## - [Claim Kunci Pertamax Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website)
+> ### 🔑 Pilih Salah satu 
+> ## [Aktifkan PERTAMAX melalui Discord (Rekomendasi)](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Aktifkan-PERTAMAX-menggunakan-Discord)
+> ## [Aktifkan PERTAMAX melalui Website Baru (Bagus untuk pemula/ tidak paham discord)](https://github.com/ryuhuu/TutorialPERTAMAX/wiki/Aktifkan-PERTAMAX-menggunakan-Website-Baru)
+> ## Aktifkan PERTAMAX melalui Website Lama (Opsional ke 2)
