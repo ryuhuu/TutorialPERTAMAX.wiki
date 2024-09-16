@@ -30,4 +30,4 @@
 
 ![gambar](https://github.com/user-attachments/assets/339f00de-b57d-4bcc-a28f-c4de7813bf52)
 
-> Source - Boci
+> Credit - Boci
