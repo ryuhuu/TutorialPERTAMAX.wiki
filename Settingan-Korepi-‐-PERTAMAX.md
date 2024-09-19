@@ -6,7 +6,7 @@
 >
 > **Normal Play** - Fitur yang cukup untuk membuat harian, menyelesaikan quest, dll... lebih mudah.
 >
-> **[DailyTP](https://discord.com/channels/1069057220802781265/1180301208162926702)** - Pengaturan untuk digunakan pada Daily TP Farming.
+> **[DailyTP](https://discord.com/channels/1251244897021722735/1275308373361033217/1275308373361033217)** - Pengaturan untuk digunakan pada Daily TP Farming.
 >
 > **Safe** - Pengaturan profil rendah untuk bermain di dunia luar.
 >
